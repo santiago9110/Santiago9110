@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="20241106_143719.jpg" width="200">
+</p>
+
 # Hi, I'm Santiago Camarda 👋
 
 💻 Full Stack Developer  
@@ -42,10 +46,10 @@ Currently, I'm continuing my studies in software development while building proj
 
 Here are some of the projects I'm working on:
 
-- 🏡 Real Estate Web Application
-- 🛒 Fullstack Development Exercises
-- 🤖 AI Content Generation System
-- 📊 Personal Projects with Node.js and Vue.js
+- 🏡 Real Estate Web Application  
+- 🛒 Fullstack Development Exercises  
+- 🤖 AI Content Generation System  
+- 📊 Personal Projects with Node.js and Vue.js  
 
 More projects coming soon.
 
